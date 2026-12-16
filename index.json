@@ -1,25 +1,25 @@
 {
  "coins": {
   "BTC": {
-   "as_of": "2026-12-16T10:00:00+00:00",
-   "mark": 43783.1,
-   "coverage_of_oi": 0.7354115264117435,
-   "in_ladder": 7542
+   "as_of": "2026-12-16T11:00:00+00:00",
+   "mark": 43709.2,
+   "coverage_of_oi": 0.7304480585737532,
+   "in_ladder": 7671
   },
   "ETH": {
-   "as_of": "2026-12-16T10:00:00+00:00",
-   "mark": 1368.2,
-   "coverage_of_oi": 0.6871152225965154,
-   "in_ladder": 2376
+   "as_of": "2026-12-16T11:00:00+00:00",
+   "mark": 1367.2,
+   "coverage_of_oi": 0.6916775643182481,
+   "in_ladder": 2380
   },
   "SOL": {
-   "as_of": "2026-12-16T10:00:00+00:00",
-   "mark": 55.144,
-   "coverage_of_oi": 0.6762381067122192,
-   "in_ladder": 1868
+   "as_of": "2026-12-16T11:00:00+00:00",
+   "mark": 55.247,
+   "coverage_of_oi": 0.6300339486452803,
+   "in_ladder": 1871
   }
  },
- "published_at": "2026-12-16T10:58:05.613494+00:00",
+ "published_at": "2026-12-16T11:58:06.092942+00:00",
  "schema": 1,
  "cli": "pip install git+https://github.com/SMatyi111/hl-ladder ; hl-ladder show BTC"
 }
