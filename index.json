@@ -19,7 +19,7 @@
    "in_ladder": 1513
   }
  },
- "published_at": "2026-12-31T22:58:04.872762+00:00",
+ "published_at": "2026-12-31T23:58:04.239262+00:00",
  "schema": 1,
  "cli": "pip install git+https://github.com/SMatyi111/hl-ladder ; hl-ladder show BTC"
 }
